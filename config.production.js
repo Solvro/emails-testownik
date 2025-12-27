@@ -17,7 +17,7 @@ export default {
     },
   },
   baseURL: {
-    url: "https://raw.githubusercontent.com/Solvro/emails-testownik/master/images/",
+    url: "https://raw.githubusercontent.com/Solvro/emails-testownik/master/images",
     tags: ["img"],
   },
   css: {
