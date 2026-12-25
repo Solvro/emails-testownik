@@ -18,21 +18,21 @@
 
 ## <img src="https://raw.githubusercontent.com/Solvro/pm-testownik/main/docs/readme/terminal.svg" alt=""> Local preview
 
-Use **Node.js 20** and npm, as in the [build workflow](./.github/workflows/build.yml).
+Use **Node.js 20** and [pnpm](https://pnpm.io/installation), as in the [build workflow](./.github/workflows/build.yml).
 
 ```bash
 git clone https://github.com/Solvro/emails-testownik.git
 cd emails-testownik
-npm ci
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 Open the address Maizzle prints in the terminal. The email's content and styling are in [`emails/template.html`](./emails/template.html), and the shared page layout is in [`layouts/main.html`](./layouts/main.html).
 
 ## <img src="https://raw.githubusercontent.com/Solvro/pm-testownik/main/docs/readme/list-checks.svg" alt=""> Build and release
 
-1. Check formatting with `npm run format:check`. To fix it, run `npm run format`.
-2. Run `npm run build` and check the result in `build/template.html`. Keep the Django template fields, which the backend fills in when sending an email.
+1. Check formatting with `pnpm format:check`. To fix it, run `pnpm format`.
+2. Run `pnpm build` and check the result in `build/template.html`. Keep the Django template fields, which the backend fills in when sending an email.
 3. When changes are pushed to `main`, GitHub Actions publishes the file as [`base.html` in the latest release](https://github.com/Solvro/emails-testownik/releases/latest).
 
 To download the published template, run the command below in the [backend](https://github.com/Solvro/backend-testownik) directory. It overwrites the local `templates/emails/base.html`.
